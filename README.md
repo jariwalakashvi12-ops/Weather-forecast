@@ -1,1 +1,1 @@
-Tthis is a simple weather forecast web app built with HTML, CSS, and JavaScript. It uses the OpenWeatherMap API to display real-time weather details like temperature, humidity, wind speed, and more. The app has a clean interface with a rotating Earth animation for a modern look.
+This is a simple weather forecast web app built with HTML, CSS, and JavaScript. It uses the OpenWeatherMap API to display real-time weather details like temperature, humidity, wind speed, and more. The app has a clean interface with a rotating Earth animation for a modern look.
